@@ -2686,7 +2686,7 @@
 
   // "dso-selector.placeholder": "Search for {{ type }}",
   // TODO Source message changed - Revise the translation
-  "dso-selector.placeholder": "Busque un {{ type }}",
+  "dso-selector.placeholder": "Buscar {{ type }}",
 
   // "dso-selector.placeholder.type.community": "community",
   "dso-selector.placeholder.type.community": "comunidad",
@@ -8937,6 +8937,12 @@
 
   // "submission.sections.jisc.error.message": "There was an error retrieving Jisc Open policy finder information",
   "submission.sections.jisc.error.message": "Hubo un error recuperando la información de Sherpa",
+
+  "submission.sections.submit.progressbar.describe.basic": "Descripción básica",
+  "submission.sections.submit.progressbar.describe.journal": "Datos de publicación",
+  "submission.sections.submit.progressbar.describe.cm.academic": "Adscripción académica y contenido",
+  "submission.sections.submit.progressbar.describe.thesis": "Datos de la tesis",
+
 
   // "submission.submit.breadcrumbs": "New submission",
   "submission.submit.breadcrumbs": "Nuevo envío",

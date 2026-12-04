@@ -5996,6 +5996,12 @@
 
   "submission.sections.jisc.error.message": "There was an error retrieving Jisc Open policy finder information",
 
+  "submission.sections.submit.progressbar.describe.basic": "Basic description",
+  "submission.sections.submit.progressbar.describe.journal": "Publication details",
+  "submission.sections.submit.progressbar.describe.cm.academic": "Academic affiliation and content",
+  "submission.sections.submit.progressbar.describe.thesis": "Thesis details",
+
+
   "submission.submit.breadcrumbs": "New submission",
 
   "submission.submit.title": "New submission",
